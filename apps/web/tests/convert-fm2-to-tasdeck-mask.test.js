@@ -572,6 +572,10 @@ async function runSyntheticConversion(tempDir, program, frameCount) {
       cwd: tempDir,
       env: converterEnv({
         FCEUX_BIN: fceuxBin,
+        // FCEUX 2.8 opens a storage-location dialog when HOME has no FCEUX
+        // folder yet, and offscreen nobody can answer it. Older versions
+        // ignore this variable and use HOME.
+        FCEUX_CONFIG_DIR: path.join(tempDir, "fceux"),
         HOME: path.join(tempDir, "home"),
         QT_QPA_PLATFORM: "offscreen",
       }),
