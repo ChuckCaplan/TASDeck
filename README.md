@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/ChuckCaplan/TASDeck/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/ChuckCaplan/TASDeck/actions/workflows/ci.yml)
 [![YouTube](https://img.shields.io/badge/YouTube-console%20verifications-informational?logo=youtube&logoColor=white)](https://www.youtube.com/@TASDeck)
-[![Verified runs](https://img.shields.io/badge/verified%20runs-51-success)](#verified-tas-runs)
+[![Verified runs](https://img.shields.io/badge/verified%20runs-52-success)](#verified-tas-runs)
 
 TASDeck lets you control a real NES from a browser and play tool-assisted speedrun (TAS) files on
 real hardware using an Arduino UNO R4. The browser provides live controller input and TAS
@@ -97,7 +97,7 @@ Browser UI  <-- WebSocket -->  Node middleware  <-- USB serial -->  UNO R4 firmw
 
 ## Verified TAS Runs
 
-The following **51** runs have completed successfully on real NES hardware with TASDeck.
+The following **52** runs have completed successfully on real NES hardware with TASDeck.
 
 Unless the notes say otherwise, each run uses the defaults: a `.tdmask` plays in `completed reads`
 sync mode at start delay 0, an `.r08` plays in `per strobe` mode at start delay 1, both controller
@@ -137,6 +137,7 @@ ports are driven, and `Skip first` is 0.
 | [Super Mario Bros. — "warpless" by HappyLee & Mars608](https://www.youtube.com/watch?v=JpjCpAvx-Nk) | 18:36.78 | [3728M](https://tasvideos.org/3728M) | `.fm2` | EverDrive N8 Pro | — |
 | [Super Mario Bros. — "Playaround" by flamexx](https://www.youtube.com/watch?v=OOrngcD9NOQ) | 23:30.36 | [User File](https://tasvideos.org/UserFiles/Info/638765452219459600) | `.fm2` | EverDrive N8 Pro | Ends on 7-1 |
 | [Super Mario Bros. — "maximum score" by HappyLee, DaSmileKat, Kzwbz, Asumeh & Kosmic](https://www.youtube.com/watch?v=NeRRpmQHe9o) | 19:01 | [6555M](https://tasvideos.org/6555M) | `.r08` | EverDrive N8 Pro | — |
+| Super Mario Bros. — Two Players Hack (v1.0) by HappyLee & Kzwbz | 04:49.09 | [6963M](https://tasvideos.org/6963M) | `.fm2` | EverDrive N8 Pro | 2 controllers. Played the FCEUX export `SMB-Two-Players.polls.r08` in `per strobe` mode at start delay 1. |
 | [Super Mario Bros. 2 (FDS / Japan) — "all items, Mario" by Kzwbz, Argentu-M & Endless Wind](https://www.youtube.com/watch?v=roWEV2iQf7M) | 23:33 | [5049M](https://tasvideos.org/5049M) | `.fm2` | EverDrive N8 Pro | — |
 | [Super Mario Bros. 2 (FDS / Japan) — "warps, Mario" by HappyLee](https://www.youtube.com/watch?v=oDotKGDbRio) | 08:04.83 | [3348M](https://tasvideos.org/3348M) | `.fm2` | EverDrive N8 Pro | — |
 | [Super Mario Bros. 2 (FDS / Japan) — "SMB2J ACE Total Control example", 2 controllers by threecreepio](https://www.youtube.com/watch?v=bP5bhUHO9tk) | 14:44 | [GitHub](https://github.com/threecreepio/smb2j-ace-tc) | `.fm2` | EverDrive N8 Pro | 2 controllers; the ~6 min black screen is the payload streaming in, not a fault |
